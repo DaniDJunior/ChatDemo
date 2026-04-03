@@ -1,0 +1,9 @@
+services:
+  chatdemo:
+    image: ${DOCKER_REGISTRY-}chatdemo
+    ports:
+      - 3111:8081
+      - 3110:8080
+    build:
+      context: .
+      dockerfile: ChatDemo.Server/Dockerfile
